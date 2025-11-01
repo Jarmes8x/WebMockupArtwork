@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Mockup</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Image -->
+        <div class="hero-image">
+            📸 Hero Image (1200x400px)
+        </div>
+
+        <!-- Inspiration Section -->
+        <div class="inspiration-section">
+            <button class="inspiration-btn" onclick="openModal()">
+                🔥 แรงบันดาลใจ
+            </button>
+        </div>
+
+        <!-- Video Section 1 -->
+        <div class="video-section">
+            <div class="video-placeholder">
+                🎬 Video Player<br>
+                <small>รองรับ .mp4 format</small>
+            </div>
+            <div class="youtube-link">
+                <a href="#" class="external-link-btn" target="_blank">
+                    🔗 รับชมฉบับเต็มบน Youtube
+                </a>
+            </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="alert('คลิกเพื่อดูรูปภาพขยาย')">รูปที่ 1</div>
+            <div class="gallery-item" onclick="alert('คลิกเพื่อดูรูปภาพขยาย')">รูปที่ 2</div>
+            <div class="gallery-item" onclick="alert('คลิกเพื่อดูรูปภาพขยาย')">รูปที่ 3</div>
+            <div class="gallery-item" onclick="alert('คลิกเพื่อดูรูปภาพขยาย')">รูปที่ 4</div>
+            <div class="gallery-item" onclick="alert('คลิกเพื่อดูรูปภาพขยาย')">รูปที่ 5</div>
+        </div>
+
+        <!-- Image with Facebook Link -->
+        <div style="position: relative;">
+            <div class="image-placeholder">
+                🖼️ Image with Social Link
+            </div>
+            <div class="youtube-link">
+                <a href="#" class="external-link-btn" target="_blank">
+                    📘 แฟนเพจ
+                </a>
+            </div>
+        </div>
+
+        <!-- Video Section 2 -->
+        <div class="video-section">
+            <div class="video-placeholder">
+                🎬 Video Player 2<br>
+                <small>รองรับ .mp4 format</small>
+            </div>
+            <div class="youtube-link">
+                <a href="#" class="external-link-btn" target="_blank">
+                    🔗 รับชมฉบับเต็มบน Youtube
+                </a>
+            </div>
+        </div>
+
+        <!-- More Images -->
+        <div class="image-placeholder">🖼️ รูปภาพ 1</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 2</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 3</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 4</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 5</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 6</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 7</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 8</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 9</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 10</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 11</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 12</div>
+        <div class="image-placeholder">🖼️ รูปภาพ 13</div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Graphic by Schwepx_ & Develop by itskyuq</p>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="inspirationModal">
+        <div class="modal-content">
+            <h2>💡 แรงบันดาลใจ</h2>
+            <p>ใส่เนื้อหาเกี่ยวกับแรงบันดาลใจของคุณที่นี่</p>
+            <button class="close-btn" onclick="closeModal()">ปิด</button>
+        </div>
+    </div>
+    
+    <script src="script.js">
+    </script>
+</body>
+</html>
